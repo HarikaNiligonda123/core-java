@@ -7,6 +7,10 @@ public class MaxSubArraySum {
 		int[] num= {-2,1,-3,4,-1,2,1,-5,4};
 		int res_Sum=Integer.MIN_VALUE;
 		int f=-1,s=-1;
+		//Carry Forward Technique
+		if(num.length==1) {
+			res_Sum=num[0];
+		}
 		for(int i=0;i<num.length;i++) {
 			int curSum=0;
 			for(int j=i;j<num.length;j++) {
