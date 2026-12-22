@@ -1,9 +1,7 @@
 package com.jdbcConn;
-
 import java.sql.Connection;
 import java.sql.DriverManager;
 import java.sql.Statement;
-
 public class jdbcConnectExample {
 
 	public static void main(String[] args) {
